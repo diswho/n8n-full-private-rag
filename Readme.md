@@ -1,7 +1,8 @@
 # Resource
-
+Github
 [https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/main](https://github.com/n8n-io/self-hosted-ai-starter-kit/tree/main)
 
+[youtube](https://youtu.be/XaDyro-iKwc?si=DXN7d7jsUfZFG4VN)
 # Docker
 Remove all containers
 ```
